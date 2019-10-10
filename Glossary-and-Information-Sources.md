@@ -1,1 +1,11 @@
-Coming soon? In the next few days probably.
+More coming soon I guess?
+
+## User Requirements Terminology
+* Participant
+* User
+* Profile
+* Username
+
+## Informational References/Links
+
+## Open Source License
