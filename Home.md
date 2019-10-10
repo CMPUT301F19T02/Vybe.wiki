@@ -1,5 +1,7 @@
-Welcome to the Vybe wiki! 
-Offering vibe checks since [TBA]
+# Welcome to the Vybe Wiki! 
+Offering vibe checks ✅ since [TBA]
+
+### [Open Source License](https://github.com/CMPUT301F19T02/Vybe/blob/master/LICENSE)
 
 ## The Team
 * [Pranav Bodawala](https://github.com/PranavB6)
