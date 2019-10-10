@@ -16,7 +16,7 @@ Offering vibe checks since [TBA]
 [TBD]
 
 ## Project Part 2
-1. Requirements Specification
+1. Product Backlog
 2. User Interface Mockup & Storyboard
 3. Object Oriented Analysis & Design
 4. Glossary & Information Sources
