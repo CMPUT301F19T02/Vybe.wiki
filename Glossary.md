@@ -31,3 +31,4 @@
 | **Accept** | A user action that grants permission to another user's request to follow |
 | **Location** | A particular place or position relating to where a user experienced a Vybe | 
 | **Map** | The graphical interface that displays mood details |
+| **Hungies** | An emotional state of wanting dem nugs 🥵 |
