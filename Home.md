@@ -5,7 +5,7 @@ Offering vibe checks ✅ since [TBA]
 
 ## The Team
 * [Pranav Bodawala](https://github.com/PranavB6)
-* [Trishia Gatiligo](https://github.com/gatilogo)
+* [Trishia Gatilogo](https://github.com/gatilogo)
 * [Mohammad Kebbi](https://github.com/TheBroMoe)
 * [Emmett Postill](https://github.com/EPostill)
 * [Raymond Sarinas](https://github.com/raysarinas)
