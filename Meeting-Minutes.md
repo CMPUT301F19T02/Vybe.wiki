@@ -104,4 +104,4 @@ How exactly are we going to be dividing up the work?
 * Raymond and Mohammad worked on the Wiki, finished the glossary and made all the pages we needed.
 * Jacob been doing research and looking into what we need for FireStore and how to use it for what we need for our app. 
 * Mohammad added the Open Source License stuff
-* Raymond and Mohammad will continue to maintain Wiki, but Team will need to put in the effort to make sure everything also stays up to date as work progresses. 
+* Raymond, Jacob and Mohammad will continue to maintain Wiki, but Team will need to put in the effort to make sure everything also stays up to date as work progresses. 
