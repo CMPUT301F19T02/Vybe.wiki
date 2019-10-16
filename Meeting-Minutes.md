@@ -45,3 +45,63 @@ Attendees: Raymond, Trishia, Jacob (and Mohammad for like 5 min)
 * How will we track this work through git commits? Might need to ask on the email chain.
 * How does this work if someone is working on a task that needs to be reviewed by multiple people? Like if someone works on something involving the UI and Firestore, who is in charge of reviewing? Will both Jacob and Trishia have to review it? If so, who has the final say? - We are probably and very likely just over thinking this
 * Trishia suggests we can pair up and comment and basically review the code specific to their parts alone, then just review overall stuff together and say if it’s okay or not.
+
+## Sunday, October 13
+Attendees: Raymond, Mohammad, Trishia, Emmett, Jacob, Pranav (ALL)
+
+### Meeting Topics From Last Time
+How exactly are we going to be dividing up the work?
+* With code reviews, presumably will have Pranav and Emmett generally oversee reviews to see if they meet both user requirements and if they follow proper convention. A third reviewer could also take a look, depending on who has more expertise on what needs to be reviewed.
+* Pranav will take lead in making sure we follow proper code convention and basically act as the architect for our project/app.
+* Pranav will also take lead in maintaining Git Workflow, apparently. 
+* Going to use both Trello and GitHub. Trello will maintain smaller tasks for issues/stories that, if to be made into issues, would be unnecessary (i.e. having a task to “update documentation” or “make a MockFlow account”).
+* GitHub integration with Trello; GitHub issues will be linked to Trello Cards which will just be tasks for the team to pick up and work on. 
+* Trello board will be made public for our TA to have access to and be able to see what we might be working on.
+* Figma was too hard to figure out so we are opting out to use MockFlow instead.
+
+### Backlog
+* Refined the Backlog together; broke down some of the bigger user stories into more manageable chunks (but still subject for refinement as we work on them later on). 
+* Emmett converted our user stories into issues so that we can later use them and integrate them onto our Trello board.
+* When we beginning actually working on the user stories and have our base code down, we will further refine our user stories so we can all work on them independently or together on branches.
+
+### Important Things Discussed
+* Jacob suggests we will likely need to have more than one database - one to be used for testing/development, and one for deployment/production when we actually demo or release the app/project for evaluation.
+* Mohammad had an epiphany and now thinks our Mood Events should be called "Vibes" (like how Twitter posts are called tweets).
+* When reviewing, reviewer needs to put their name on the Trello card for task being reviewed to be held accountable if anything goes wrong.
+* Need to look into FireStore/FireBase integration and usage of Geolocation tags and Google Maps API stuff. - Jacob?
+* Will try to have weekly meetings on Saturdays from 11am-2pm in DICE 1-250 (Mohammad already got it booked for us).
+* No meeting Saturday, October 19. Will have a brief one on Friday, October 18, most likely. 
+
+#### Git Workflow
+1. Convert User Story to an Issue
+2. Under Issues tab on GitHub, add a new Issue
+  * Name what the Issue is doing/what it's for
+  * Add reference to User Story that was converted into an issue
+3. Assign an owner on the story to be responsible for making sure the story requirements get completed and make sure to have a list of tasks that could be worked on by multiple people.
+
+* Branch Naming Convention: **UserStory:**_IssueID_**.Task/SubIssue**
+
+### PROJECT PART 2 DELIVERABLES UPDATE
+
+#### PRODUCT BACKLOG
+* Emmett and Mohammad broke down user requirements into issues on GitHub, and into user stories. Emmett added rationale to each story.
+* Today, worked together to break up bigger user stories and requirements into smaller chunks.
+* Sized stories accordingly and refined rationale on some stories. 
+* This should be finished, might add Backlog information on Wiki. 
+
+#### USER INTERFACE MOCKUPS AND STORYBOARD SEQUENCES
+* Raymond got started on the Mockup UI/Storyboard, and made a MockFlow account for all of us to use.
+* Trishia worked on and did bulk of the work on the Mockup UI and finished up the Storyboard. Mohammad did work on it too.
+* Team looked over UI Mockups and Storyboard and refined a little bit.
+* Raymond and Trishia will finish up UI Mockups (just need to add labels and descriptions) and update Wiki.
+
+#### OBJECT-ORIENTED ANALYSIS AKA UML DIAGRAM
+* Jacob, Pranav, Trishia, and Emmett started working on UML diagram. 
+* Pranav will take on most of the effort into making the UML Diagram with Team's consultation.
+* Should be finished by Thursday, October 17.
+
+#### GLOSSARY AND INFO SOURCES
+* Raymond and Mohammad worked on the Wiki, finished the glossary and made all the pages we needed.
+* Jacob been doing research and looking into what we need for FireStore and how to use it for what we need for our app. 
+* Mohammad added the Open Source License stuff
+* Raymond and Mohammad will continue to maintain Wiki, but Team will need to put in the effort to make sure everything also stays up to date as work progresses. 
