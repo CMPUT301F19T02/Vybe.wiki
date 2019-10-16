@@ -15,7 +15,7 @@ Offering vibe checks ✅ since [TBA]
 [TBD]
 
 ## Meeting Minutes
-[Tuesday October 8](https://github.com/CMPUT301F19T02/Vybe/wiki/Meeting-Minutes)
+[Click Here](https://github.com/CMPUT301F19T02/Vybe/wiki/Meeting-Minutes)
 
 ## Project Part 2
 1. [Product Backlog](https://github.com/CMPUT301F19T02/Vybe/wiki/Product-Backlog)
