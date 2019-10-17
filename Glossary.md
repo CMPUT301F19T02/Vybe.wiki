@@ -6,7 +6,7 @@
 | **Attribute** | A characteristic ascribed to a Vibe |
 | **Crowd** | A social situation referring to more than several people (i.e. more than 5) |
 | **Decline** | A user action that denies another user's request to follow them |
-| **Emoticons** | A picture representation of an emotional state |
+| **Emoticon** | A picture representation of an emotional state |
 | **Emotional State** | The current mood felt by a participant during an event |
 | **Filter** | A way of sorting/organizing Mood History provided some specification | 
 | **Follow** | A user action that results in a user subscribing to another user's most recent mood/mood history | 
