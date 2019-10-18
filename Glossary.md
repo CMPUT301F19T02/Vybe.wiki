@@ -15,7 +15,6 @@
 | **Mandatory** | An attribute that is required to be given for a Vibe |
 | **Map** | The graphical interface that displays mood details |
 | **Mood Details** | The individual attributes that define a Vibe, both optional and mandatory |
-| **Mood Event** | An object that contains a Mood, trigger of said Mood, the current date, time and (optional) location relating to said Mood |
 | **Mood History** | A list of Vibes containing a user's previously posted moods and the most recent Vibes posted by participants the user follows |
 | **Mood** | A (temporary) state of mind and emotion 😌|
 | **Optional** | An attribute that is not required to be given for a Vibe |
@@ -30,5 +29,5 @@
 | **Trigger** | The occurrence of a Mood being felt due to a reason (i.e. a social situation) |
 | **User** | A participant that uses Vybe to assist in understanding the emotional states and triggers of individuals and groups |
 | **Username** | The unique Vybe ID provided by a user | 
-| **Vibe** | A structured post that represents a Mood Event |
+| **Vibe** | A structured post that contains a Mood, trigger of said Mood, the current date, time and (optional) location relating to said Mood. With respect to the User Requirements, a Vibe is synonymous with Mood Event |
 | **View** | Reading the details of a Vibe | 
