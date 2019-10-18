@@ -1,1 +1,3 @@
-Coming soon? In the next few days probably.
+### Initial UML Diagram
+
+![UMLv1](https://github.com/CMPUT301F19T02/Vybe/blob/master/doc/UML.png?raw=true)
