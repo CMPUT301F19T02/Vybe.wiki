@@ -1,5 +1,5 @@
 # Welcome to the Vybe Wiki! 
-Offering vibe checks ✅ since 2019.
+Offering vibe checks ✅ since 2019 😳
 
 ### [Open Source License](https://github.com/CMPUT301F19T02/Vybe/blob/master/LICENSE)
 
