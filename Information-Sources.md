@@ -10,6 +10,7 @@ Mohammad's Ridebook
 
 ## Assets
 * Firebase Firestore
+* [Emoji Set](https://www.joypixels.com)
 
 ## References
 * [Mockflow](https://mockflow.com/app/#Wireframe) used for UI Mockup and Storyboarding
