@@ -1,6 +1,6 @@
 ## User Requirements Terminology
 
-| Key Terms | Definitions |
+| Key Term | Definition |
 | ------------- |:-------------|
 | **Accept** | A user action that grants permission to another user's request to follow |
 | **Attribute** | A characteristic ascribed to a Vibe |
@@ -31,3 +31,8 @@
 | **Username** | The unique Vybe ID provided by a user | 
 | **Vibe** | A structured post that contains a Mood, trigger of said Mood, the current date, time and (optional) location relating to said Mood. With respect to the User Requirements, a Vibe is synonymous with Mood Event |
 | **View** | Reading the details of a Vibe | 
+
+## Emotional State Terminology
+
+| Emotional State | Associated Emoticon | Definition |
+|-------------|-------------|:-------------|
