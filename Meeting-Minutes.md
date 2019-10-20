@@ -105,3 +105,33 @@ How exactly are we going to be dividing up the work?
 * Jacob been doing research and looking into what we need for FireStore and how to use it for what we need for our app. 
 * Mohammad added the Open Source License stuff
 * Raymond, Jacob and Mohammad will continue to maintain Wiki, but Team will need to put in the effort to make sure everything also stays up to date as work progresses. 
+
+## Friday, October 18
+Attendees: Raymond, Mohammad, Trishia, Emmett, Jacob, Pranav (ALL)
+
+### Agenda
+* Finalizing submission for Project Part 2
+* Need to get started on code base to be able to start working on actual issues ourselves
+* Need to prioritize list of issues so we know what to work on first.
+* Team should work on different things (maybe together in smaller groups) to cover more ground?
+
+### Backlog
+* Moe and Ray refined the Backlog together; broke down some of the high priority user stories (i.e. those that we need part of our code base) to have task lists that any one of us is able to pick up and work on.
+* Emmett to continue working on Backlog and making task lists for later issues. 
+
+### Important Things Discussed
+* We have come to an agreement that we will, for the most part revert our initial thoughts on renaming “Mood Events” to “Vibes” instead, we will refer to anything with the word “Mood” with “Vibe” i.e. an “Emotional State” is just a “Vibe” and a “Mood Event” will be a “Vibe Event”
+* This will be reflected in our code base, however, a separate issue to update all the documentation, including the UML and storyboards/mockups should be made?
+* Trishia, Pranav, and Jacob worked on the code base together. Still a work in progress, still needs some refinement/review.
+* We need to further refine stories because our code base as it currently stands has involved and intertwined multiple issues at once with small missing pieces that are still to be worked on from each of those issues. 
+* Busy week next week with all of us having at least 2 midterms, planning to not have much done by then. Will have another work session next Saturday to get things going smoother. 
+
+## Saturday, October 26
+Attendees: 
+
+### Agenda
+* Finalizing what exactly we plan to have accomplished/completed by November 8 (Part 3)
+* Need to re-organize what we have done for the code base and figure out which issues have actually been fully covered/completed. 
+* Need to prioritize list of issues so we know what to work on first.
+* What did we all get done since last week?
+* Work Session in groups
