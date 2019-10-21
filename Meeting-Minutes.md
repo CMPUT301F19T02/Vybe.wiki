@@ -125,6 +125,7 @@ Attendees: Raymond, Mohammad, Trishia, Emmett, Jacob, Pranav (ALL)
 * Trishia, Pranav, and Jacob worked on the code base together. Still a work in progress, still needs some refinement/review.
 * We need to further refine stories because our code base as it currently stands has involved and intertwined multiple issues at once with small missing pieces that are still to be worked on from each of those issues. 
 * Busy week next week with all of us having at least 2 midterms, planning to not have much done by then. Will have another work session next Saturday to get things going smoother. 
+* Decided that team will no longer use Trello because we may begin to run into the issue of micromanaging and such.
 
 ## Saturday, October 26
 Attendees: 
@@ -135,3 +136,4 @@ Attendees:
 * Need to prioritize list of issues so we know what to work on first.
 * What did we all get done since last week?
 * Work Session in groups
+* Delete Trello board
