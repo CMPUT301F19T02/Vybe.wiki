@@ -14,7 +14,6 @@ Offering vibe checks ✅ since 2019 😳
 * [Jacob Wong](https://github.com/jacobwong98)
 
 ## Reference Documentation
-[Trello](https://trello.com/b/lh1j0E7l/cmput301f19t02) for keeping track of small tasks for issues
 
 ## Meeting Minutes
 [Click Here](https://github.com/CMPUT301F19T02/Vybe/wiki/Meeting-Minutes)
