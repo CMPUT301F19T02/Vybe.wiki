@@ -1,8 +1,28 @@
 ## Extra Libraries
 [TBD]
 
+## Why LocalDateTime?
+* Basically, the Date object is a [redacted] to use so they made it better.
+* For documentation purposes, the main reason for choosing the Java 8 Date/Time API is it's Ease of use and Ease of Understanding over the previous Date object.
+
+Examples of Use:
+```java
+LocalDate localDate = LocalDate.now();
+LocalDate.of(2015, 02, 20);
+LocalDate.parse("2015-02-20");
+
+LocalDate tomorrow = LocalDate.now().plusDays(1);
+localDateTime.minusHours(2);
+DayOfWeek sunday = LocalDate.parse("2016-06-12").getDayOfWeek();
+boolean leapYear = LocalDate.now().isLeapYear();
+
+localDateTime.format(DateTimeFormatter.ofPattern("yyyy/MM/dd"));
+String localDateString = localDateTime.format(DateTimeFormatter.ISO_DATE);
+```
+
 ## Borrowed/Referenced Code
 * [Firestore Login/Authentication](https://github.com/firebase/quickstart-android/tree/570f9c4c646bd7b519cd64897b56156751c56587/auth/app/src/main/java/com/google/firebase/quickstart/auth/java)
+* [LocalDateTime Usage](https://www.baeldung.com/java-8-date-time-intro)
 
 Mohammad's Ridebook
 * [OnClick Stubbing (Java)](https://github.com/TheBroMoe/kebbi-RideBook/blob/6706b2dea096029e57c39ed0b390f756309eaa70/code/KebbiRideBook/app/src/main/java/com/example/kebbi_ridebook/MainActivity.java#L70)
