@@ -19,6 +19,7 @@ boolean leapYear = LocalDate.now().isLeapYear();
 localDateTime.format(DateTimeFormatter.ofPattern("yyyy/MM/dd"));
 String localDateString = localDateTime.format(DateTimeFormatter.ISO_DATE);
 ```
+## How to use Firestore
 
 ## Borrowed/Referenced Code
 * [Firestore Login/Authentication](https://github.com/firebase/quickstart-android/tree/570f9c4c646bd7b519cd64897b56156751c56587/auth/app/src/main/java/com/google/firebase/quickstart/auth/java)
