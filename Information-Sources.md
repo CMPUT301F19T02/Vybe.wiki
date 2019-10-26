@@ -34,6 +34,27 @@ Steps to connect to Firestore and query the tables:
 	```java
 	final CollectionReference collectionReference = db.collection(collectionName);
 	```
+3. Then need to define a Hashmap to be used as the data to be saved/added to the Database
+	```java
+	HashMap<String, Object> data = new HashMap<>();
+	data.put("integer", 123);
+	data.put("string", "hello world");
+	data.put("date", localdate);
+	```
+4. See the list of example queires below. Can also add OnSuccess/Failure Listeners
+	### Add Query
+	```java
+	collectionReference
+		.document(documentName)
+		.set(data);
+	```
+	### Delete Query
+	```java
+	collectionReference
+		.document(documentName)
+		.delete();
+	```
+5. 
 ## Borrowed/Referenced Code
 * [Firestore Login/Authentication](https://github.com/firebase/quickstart-android/tree/570f9c4c646bd7b519cd64897b56156751c56587/auth/app/src/main/java/com/google/firebase/quickstart/auth/java)
 * [LocalDateTime Usage](https://www.baeldung.com/java-8-date-time-intro)
