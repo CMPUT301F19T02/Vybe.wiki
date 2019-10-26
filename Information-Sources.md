@@ -1,3 +1,4 @@
+
 ## Extra Libraries
 [TBD]
 
@@ -20,7 +21,13 @@ localDateTime.format(DateTimeFormatter.ofPattern("yyyy/MM/dd"));
 String localDateString = localDateTime.format(DateTimeFormatter.ISO_DATE);
 ```
 ## How to use Firestore
-
+Steps to connect to Firestore and query the tables:
+1. Add the following line of code as an attribute for the class: 
+	`FirebaseFirestore db = FirebaseFirestore.getInstance();`
+	Also need to add import statement for Firestore
+	`import com.google.firebase.firestore.FirebaseFirestore;`
+2.  (Optional) If we are referencing the same collection can add the following:
+	`final CollectionReference collectionReference = db.collection(collectionName);`
 ## Borrowed/Referenced Code
 * [Firestore Login/Authentication](https://github.com/firebase/quickstart-android/tree/570f9c4c646bd7b519cd64897b56156751c56587/auth/app/src/main/java/com/google/firebase/quickstart/auth/java)
 * [LocalDateTime Usage](https://www.baeldung.com/java-8-date-time-intro)
