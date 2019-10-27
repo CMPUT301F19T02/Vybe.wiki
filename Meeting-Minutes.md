@@ -128,12 +128,35 @@ Attendees: Raymond, Mohammad, Trishia, Emmett, Jacob, Pranav (ALL)
 * Decided that team will no longer use Trello because we may begin to run into the issue of micromanaging and such.
 
 ## Saturday, October 26
-Attendees: 
+Attendees: Raymond, Mohammad, Trishia, Emmett, Jacob, Pranav (ALL)
 
 ### Agenda
 * Finalizing what exactly we plan to have accomplished/completed by November 8 (Part 3)
 * Need to re-organize what we have done for the code base and figure out which issues have actually been fully covered/completed. 
-* Need to prioritize list of issues so we know what to work on first.
+* Need to prioritize list of issues so we know what to work on first. ✅
 * What did we all get done since last week?
 * Work Session in groups
-* Delete Trello board
+* Delete Trello board ✅
+
+### Minutes
+* We have created Milestone for Part 3, that is, we plan to finish all necessary work so that the project/application works for an individual user for their own personal use. Part 4 will involve implementation of the social aspect in its entirety more or less.
+* Moe and Ray refined the Backlog and will continue do so at weekly meetings most likely with consultation from rest of team. Team discussed what we will be working on.
+* Busy week for everyone with midterms with not a lot of progress having been made. 
+* We need to work on overhauling the UML provided Ali's feedback as well as refining it as we go along, including our code base.
+* Emmett will take a look at how we are going to implement using Locations as part of Mood/Vibe Events, as well as handling whatever Intent tests we may need to have. 
+* Code base merged and ready for work (and refinement once UML completed).
+
+
+### Planned Work
+* Moe and Ray continue to work on Issue #35, as well as working on adding unit tests for the code base when ready. 
+* Trishia going to look into how we should be selecting Emotional States (Vibes) when creating a new Vibe Event. 
+* Jacob working on setting up Firestore for the team to use.
+* Pranav and Emmet working on modifying the UML as well as the model classes we will need as part of our base.
+* After next lab, Moe will try to set up and maintain CI Pipeline (if necessary).
+
+## Saturday, November 2
+Attendees: 
+
+### Agenda
+* What did we get done so far? How much do we have left to do in the next 6 days?
+* Distributing work more efficiently and being more consistent across how we have been working (Retro)
