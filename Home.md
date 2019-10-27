@@ -1,7 +1,7 @@
 # Welcome to the Vybe Wiki! 
 Offering vibe checks ✅ since 2019 😳
 
-![DISCLAIMER: THIS IA A PLACEHOLDER](https://www.sccpre.cat/mypng/detail/246-2462725_thinking-eggplant-sucking-eggplant-emoji-gif.png)
+![VibeCon](https://github.com/CMPUT301F19T02/Vybe/blob/master/doc/vybe.png)
 
 ### [Open Source License](https://github.com/CMPUT301F19T02/Vybe/blob/master/LICENSE)
 
