@@ -56,6 +56,7 @@ Steps to connect to Firestore and query the tables:
 	```
 5. Whenever there is an update to the Database, add the following event listener to get the up to date information:
 	```java
+	// 'this' will have this listener only run when the current activity is alive
 	collectionReference.addSnapshotListener(this, new EventListener<QuerySnapshot>() {     
 		@Override
 		public void onEvent(@Nullable QuerySnapshot queryDocumentSnapshots, @Nullable FirebaseFirestoreException e) {  
