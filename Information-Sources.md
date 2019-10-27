@@ -54,7 +54,18 @@ Steps to connect to Firestore and query the tables:
 		.document(documentName)
 		.delete();
 	```
-5. 
+5. Whenever there is an update to the Database, add the following event listener to get the up to date information:
+	```java
+	collectionReference.addSnapshotListener(this, new EventListener<QuerySnapshot>() {     
+		@Override
+		public void onEvent(@Nullable QuerySnapshot queryDocumentSnapshots, @Nullable FirebaseFirestoreException e) {  
+		        for (QueryDocumentSnapshot doc : queryDocumentSnapshots){  
+		              // doc.getId() is the name/ID of the document
+		              // doc.getData().get(field_name)
+		        }  
+		}  
+	});
+	```
 ## Borrowed/Referenced Code
 * [Firestore Login/Authentication](https://github.com/firebase/quickstart-android/tree/570f9c4c646bd7b519cd64897b56156751c56587/auth/app/src/main/java/com/google/firebase/quickstart/auth/java)
 * [LocalDateTime Usage](https://www.baeldung.com/java-8-date-time-intro)
