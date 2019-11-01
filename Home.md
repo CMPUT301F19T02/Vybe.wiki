@@ -1,7 +1,7 @@
 # Welcome to the Vybe Wiki! 
 Offering vibe checks ✅ since 2019 😳
 
-![VibeCon](https://github.com/CMPUT301F19T02/Vybe/blob/master/doc/vybe.png)
+![VibeCon](https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/vybe.png)
 
 ### [Open Source License](https://github.com/CMPUT301F19T02/Vybe/blob/master/LICENSE)
 
