@@ -36,11 +36,11 @@
 
 | Vibe | Emoticon | Color | Definition |
 |-------------|:-------------:|-------------|:-------------|
-| **Angry** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/doc/Vibes/anger.png" width="30" height="30"> | Red | A strong uncomfortable and hostile response to a perceived provocation, hurt or threat|
-| **Happy** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/doc/Vibes/happy.png" width="30" height="30"> | Yellow | Enjoying, showing, or marked by pleasure, satisfaction, or joy|
-| **Sad** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/doc/Vibes/sad.png" width="30" height="30"> | Gray | Affected by unhappiness or grief; sorrowful or mournful|
-| **Disgust** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/doc/Vibes/disgust.png" width="30" height="30"> | Green | Profound dislike or annoyance caused by something sickening or offensive|
-| **Fear** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/doc/Vibes/fear.png" width="30" height="30"> | Blue | An unpleasant or disturbing feeling caused by the presence or imminence of danger|
-| **Suprise** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/doc/Vibes/surprise.png" width="30" height="30"> | Orange | To cause to feel wonder, astonishment, or amazement, as at something unanticipated|
-| **Vibeless** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/doc/Vibes/default.png" width="30" height="30"> | Yellow | Devoid of or not subject to emotion or expressionless |
-| **Clownery** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/doc/Vibes/clownery.png" width="30" height="30"> | Clown | When acting like a fool |
+| **Angry** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/anger.png" width="30" height="30"> | Red | A strong uncomfortable and hostile response to a perceived provocation, hurt or threat|
+| **Happy** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/happy.png" width="30" height="30"> | Yellow | Enjoying, showing, or marked by pleasure, satisfaction, or joy|
+| **Sad** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/sad.png" width="30" height="30"> | Gray | Affected by unhappiness or grief; sorrowful or mournful|
+| **Disgust** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/disgust.png" width="30" height="30"> | Green | Profound dislike or annoyance caused by something sickening or offensive|
+| **Fear** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/fear.png" width="30" height="30"> | Blue | An unpleasant or disturbing feeling caused by the presence or imminence of danger|
+| **Suprise** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/surprise.png" width="30" height="30"> | Orange | To cause to feel wonder, astonishment, or amazement, as at something unanticipated|
+| **Vibeless** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/default.png" width="30" height="30"> | Yellow | Devoid of or not subject to emotion or expressionless |
+| **Clownery** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/clownery.png" width="30" height="30"> | Clown | When acting like a fool |
