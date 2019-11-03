@@ -82,3 +82,4 @@ Mohammad's Ridebook
 ## References
 * [Mockflow](https://mockflow.com/app/#Wireframe) used for UI Mockup and Storyboarding
 * UML Designed using [PlantUML](http://plantuml.com)
+* [Factory Pattern](https://alvinalexander.com/java/java-factory-pattern-example)
