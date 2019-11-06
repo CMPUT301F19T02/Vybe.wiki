@@ -1,4 +1,5 @@
 
+
 ## Extra Libraries
 [TBD]
 
@@ -42,8 +43,13 @@ Steps to connect to Firestore and query the tables:
 	data.put("date", localdate);
 	```
 4. See the list of example queires below. Can also add OnSuccess/Failure Listeners
-	### Add Query
+	### Add/Update Query
 	```java
+	// Add with Document name as randomly-generated GUID
+	collectionReference.add(data);
+	
+	// Add if documentName is not in the collection
+	// Otherwise, it updates document equal to documentName
 	collectionReference
 		.document(documentName)
 		.set(data);
@@ -63,6 +69,7 @@ Steps to connect to Firestore and query the tables:
 		        for (QueryDocumentSnapshot doc : queryDocumentSnapshots){  
 		              // doc.getId() is the name/ID of the document
 		              // doc.getData().get(field_name)
+		              // doc.getDateTime(field_name) if field is Timestamp in Firestore
 		        }  
 		}  
 	});
