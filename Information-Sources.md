@@ -60,6 +60,17 @@ Steps to connect to Firestore and query the tables:
 		.document(documentName)
 		.delete();
 	```
+	### Order By Query
+	```java
+	collectionReference
+		.orderBy("date", Query.Direction.ASCENDING);
+	```
+	### Get Firestore generated ID
+	```java
+	String id = collectionReference.document().getId();
+	data.put("id", id);
+	collectionReference.document(id).set(data);
+	```
 5. Whenever there is an update to the Database, add the following event listener to get the up to date information:
 	```java
 	// 'this' will have this listener only run when the current activity is alive
