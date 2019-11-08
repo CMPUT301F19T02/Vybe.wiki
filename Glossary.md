@@ -39,5 +39,5 @@
 | **Happy** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/happy.png" width="30" height="30"> | Yellow | Enjoying, showing, or marked by pleasure, satisfaction, or joy|
 | **Sad** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/sad.png" width="30" height="30"> | Gray | Affected by unhappiness or grief; sorrowful or mournful|
 | **Scared** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/scared.png" width="30" height="30"> | Blue | An unpleasant or disturbing feeling caused by the presence or imminence of danger|
-| **Suprised** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/surprised.png" width="30" height="30"> | Orange | To cause to feel wonder, astonishment, or amazement, as at something unanticipated|
+| **Surprised** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/surprised.png" width="30" height="30"> | Orange | To cause to feel wonder, astonishment, or amazement, as at something unanticipated|
 | **Vibeless** |<img src="https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Vibes/vibeless.png" width="30" height="30"> | Purple | Devoid of or not subject to emotion or expressionless; used as the default vibe selected |
