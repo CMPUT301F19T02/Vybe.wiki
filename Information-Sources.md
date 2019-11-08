@@ -16,7 +16,7 @@
 
 ## Assets
 * Firebase Firestore
-* [Emoji Set](https://openmoji.org/)
+* Open Source Emoji/Emoticon Set Sourced from [Openmoji](https://openmoji.org/)
 
 ## References
 * [Mockflow](https://mockflow.com/app/#Wireframe) used for UI Mockup and Storyboarding
