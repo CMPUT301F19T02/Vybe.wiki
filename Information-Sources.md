@@ -21,3 +21,4 @@
 ## References
 * [Mockflow](https://mockflow.com/app/#Wireframe) used for UI Mockup and Storyboarding
 * UML Designed using [PlantUML](http://plantuml.com)
+* Firebase Security [Rules](https://firebase.google.com/docs/firestore/security/rules-query)
