@@ -6,7 +6,7 @@
 ## Documentation
  * [Why LocalDateTime?](https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/LocalDateTime.md)
  * [How to use Firestore](https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Firestore.md)
- * [Glide](https://bumptech.github.io/glide/)
+ * [Glide](https://bumptech.github.io/glide/) & [Firebase Storage Download Files Documentation](https://firebase.google.com/docs/storage/android/download-files?authuser=1)
 
 ## Borrowed/Referenced Code
 * [Firestore Login/Authentication](https://github.com/firebase/quickstart-android/tree/570f9c4c646bd7b519cd64897b56156751c56587/auth/app/src/main/java/com/google/firebase/quickstart/auth/java)
