@@ -1,7 +1,7 @@
 
 
 ## Extra Libraries
-[TBD]
+* [Caroussel Picker](https://github.com/GoodieBag/CarouselPicker)
 
 ## Documentation
  * [Why LocalDateTime?](https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/LocalDateTime.md)
@@ -23,4 +23,3 @@
 * [Mockflow](https://mockflow.com/app/#Wireframe) used for UI Mockup and Storyboarding
 * UML Designed using [PlantUML](http://plantuml.com)
 * Firebase Security [Rules](https://firebase.google.com/docs/firestore/security/rules-query)
-* [Caroussel Picker](https://github.com/GoodieBag/CarouselPicker)
