@@ -181,8 +181,53 @@ Attendees: Raymond, Mohammad, Trishia, Emmett, Jacob
 * Emmett will take on integrating authentication with Firestore and Google Maps services into our app.
 
 ## Wednesday, November 13
-Attendees: 
+Attendees: Raymond, Mohammad, Trishia, Emmett, Jacob, Pranav
 
 ### Agenda
 * Complete work on what we missed in Part 3 Milestone and what we can do.
 * Discuss how much work we want to get done this week and refine all remaining backlog stories/issues.
+* Do we still want to do Travis CI? GitHub CI is also an option.
+* Cleaning up Product Backlog/Issues
+* Do we want to use Toast everywhere?
+* Choosing a custom selector for picking a Vibe
+
+### Minutes
+* All worked collaboratively before deadline for Part 3, managed to complete a majority of what we wanted for the Part 3 Milestone. Only had issues with the Map View, but we are still able to see the Map. 
+* A lot of the testing was not completed since we still haven't decided how to test with the Database.
+* Will try to get everything done from Part 3 Milestone, and by the end of the week try to get logging in with authentication completed. 
+* Mohammad will look into using other CI options but probably will not have time to implement/use.
+* Pranav will handle where we will be using Toast
+* Raymond figured out the Custom Picker - we will be using a CarouselPicker library.
+* Need to do a lot of refactoring because of last minute changes and additions from working on Part 3. - Need to do these ASAP because might get swamped with having to refactor too much of the base. 
+
+### Planned Work
+* Continue on finishing the Part 3 Milestone issues/stories/.
+* Raymond will continue to divide up work and oversee what is going on over the week, finish implementing the CarouselPicker and work on refactoring and assisting with UI aspect of the Map View. 
+* Mohammad continue looking into using some sort of CI, updating all documentation and continue to work on creating the UI/intent tests while assisting with any other issues that need to be worked on.
+* Jacob to continuously be integrating various database-related functionality including user authentication, and work with Emmett to finish the Map View functionality. 
+* Emmett will work with Jacob to continue getting the Map View functionality working and good to go. Lots of authentication/database-related issues with this. 
+* Trishia will work on getting started with the social/multi-player aspect of the application. Once Jacob has gotten the user authentication working, Trishia will implement Searching for Users functionality. 
+* Pranav to work mostly on refactoring everything from the Part 3 milestone and manage making sure our code is coherent. 
+
+## Friday, November 15
+Attendees: Raymond, Mohammad, Trishia, Emmett, Jacob, Pranav
+
+### Agenda
+* Mostly a work session, get up to speed with what everyone is working on. 
+* What are we doing with CI?
+* Try to get all stories that are being worked on/are in progress done by the end of the day.
+
+### Minutes
+* Raymond got the CarouselPicker working but performance is lagging? Might have to consider refactoring how we have our VibeFactory.
+* Jacob and Emmett got the Map View functionality done!
+* Mohammad says no more CI, and is looking into if we should move from using Robotium to Espresso for our UI/Intent/Integration tests because of issues with testing certain aspects of the application code. 
+* Mohammad will also take on doing a majority of testing - working mostly on creating black-box testing from user perspective and will continue to due QA-related activities.
+* Trishia added custom toolbar and continuing to work on UI issues.
+* Pranav still refactoring and finally implementing Social Situation enums.
+* Got through refining all current issues related to the rest of the user requirements.
+* Will need to continue refactoring as we go since the current refactoring issue is getting too big.
+
+### Planned Work
+* Continuing planned work from last meeting.
+* By next week, we want to complete Searching for Users, Viewing Profiles, implementing a Map Fragment when viewing Vibe Event details, and any other refactoring issues done. 
+* Towards next weekend, want all user requirement functionality completed. Following/Follower requests should be started to work on by next weekend/meeting to make sure we have at least one week of leeway time to fix any outstanding issues and refactoring that is required. 
