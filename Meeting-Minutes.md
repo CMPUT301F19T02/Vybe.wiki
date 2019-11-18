@@ -236,6 +236,7 @@ Attendees: Raymond, Mohammad, Trishia, Emmett, Jacob, Pranav
 ## Saturday, November 23
 Attendees:
 
-## Agenda
+### Agenda
 * Intend to mostly have this be work session to get all user requirement issues/stories completed.
 * How will we divide up the work for refining and refactoring our code once all user functionality requirements are implemented?
+* What 'Wow Factor' functionality do we want to try to work on once everything else is completed?
