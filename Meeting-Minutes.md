@@ -231,3 +231,11 @@ Attendees: Raymond, Mohammad, Trishia, Emmett, Jacob, Pranav
 * Continuing planned work from last meeting.
 * By next week, we want to complete Searching for Users, Viewing Profiles, implementing a Map Fragment when viewing Vibe Event details, and any other refactoring issues done. 
 * Towards next weekend, want all user requirement functionality completed. Following/Follower requests should be started to work on by next weekend/meeting to make sure we have at least one week of leeway time to fix any outstanding issues and refactoring that is required. 
+* End of work session - got all in progress stories and Part 3 Milestone issues done!
+
+## Saturday, November 23
+Attendees:
+
+## Agenda
+* Intend to mostly have this be work session to get all user requirement issues/stories completed.
+* How will we divide up the work for refining and refactoring our code once all user functionality requirements are implemented?
