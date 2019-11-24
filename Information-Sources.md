@@ -14,6 +14,7 @@
 * [Factory Pattern](https://alvinalexander.com/java/java-factory-pattern-example)
 * [OnClick Stubbing (Java)](https://github.com/TheBroMoe/kebbi-RideBook/blob/6706b2dea096029e57c39ed0b390f756309eaa70/code/KebbiRideBook/app/src/main/java/com/example/kebbi_ridebook/MainActivity.java#L70)
 * [OnClick Stubbing (XML)](https://github.com/TheBroMoe/kebbi-RideBook/blob/6706b2dea096029e57c39ed0b390f756309eaa70/code/KebbiRideBook/app/src/main/res/layout/activity_main.xml#L35)
+* [Sorting by Object Attribute](https://stackoverflow.com/questions/2784514/sort-arraylist-of-custom-objects-by-property)
 
 ## Assets
 * Firebase Firestore
