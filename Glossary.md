@@ -23,7 +23,7 @@
 | **Trigger** | The occurrence of a vibe being felt due to a reason (i.e. a social situation) |
 | **User** | A participant that uses Vybe to assist in understanding the vibes and triggers of individuals and groups |
 | **Username** | The unique vibe ID provided by a user |
-| **Vibe** | The current state of mind and emotion felt by a participant during an event; with respect to the User Requirements, a vibe is synonymous with a mood |
+| **Vibe** | The current state of mind and emotion felt by a participant during an event; with respect to the User Requirements, a vibe is synonymous with an emotional state |
 | **Vibe Event** | A structured post that contains a vibe, the current date and time, and (optional) trigger of said vibe and location relating to said vibe; with respect to the User Requirements, a vibe event is synonymous with a mood event |
 | **Vibe History** | A list of vibe events containing a user's previously posted vibe events and the most recent vibes posted by participants the user follows; with respect to the User Requirements, vibe history is synonymous with mood history |
 | **View** | Reading the details of a Vibe | 
