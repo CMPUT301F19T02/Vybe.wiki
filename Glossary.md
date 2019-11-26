@@ -4,7 +4,6 @@
 | ------------- |:-------------|
 | **Accept** | A user action that grants permission to another user's request to follow |
 | **Attribute** | A characteristic ascribed to a vibe event|
-| **Crowd** | A social situation referring to more than several people |
 | **Decline** | A user action that denies another user's request to follow them |
 | **Emoticon** | A picture representation of a vibe |
 | **Filter** | A way of sorting/organizing vibe history provided some specification | 
@@ -19,15 +18,14 @@
 | **Profile** | A user account linked to a username |
 | **Reason** | The set of conditions that cause a vibe to be felt |
 | **Request** | A user action that notifies another user about wanting to follow them, for which the user may accept or decline |
-| **Several** | A social situation referring to 3 to 5 people
 | **Sharing** | A user action that displays a vibe to a user's followers (i.e. posting a vibe) | 
 | **Social Situation** | The number of people involved in the vibe |
 | **Trigger** | The occurrence of a vibe being felt due to a reason (i.e. a social situation) |
 | **User** | A participant that uses Vybe to assist in understanding the vibes and triggers of individuals and groups |
 | **Username** | The unique vibe ID provided by a user |
-| **Vibe** | The current state of mind and emotion felt by a participant during an event |
-| **Vibe Event** | A structured post that contains a Mood, trigger of said Mood, the current date, time and (optional) location relating to said Mood. With respect to the User Requirements, a Vibe is synonymous with Mood Event |
-| **Vibe History** | A list of vibe events containing a user's previously posted vibe events and the most recent vibes posted by participants the user follows |
+| **Vibe** | The current state of mind and emotion felt by a participant during an event; with respect to the User Requirements, a vibe is synonymous with a mood |
+| **Vibe Event** | A structured post that contains a vibe, the current date and time, and (optional) trigger of said vibe and location relating to said vibe; with respect to the User Requirements, a vibe event is synonymous with a mood event |
+| **Vibe History** | A list of vibe events containing a user's previously posted vibe events and the most recent vibes posted by participants the user follows; with respect to the User Requirements, vibe history is synonymous with mood history |
 | **View** | Reading the details of a Vibe | 
 
 ## Vibe Terminology
