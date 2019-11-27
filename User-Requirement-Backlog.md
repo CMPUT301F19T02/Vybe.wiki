@@ -1,6 +1,6 @@
-| Requirement ID | Requirement Name | Rationale |
-|-------------|-------------|-------------|
-| 01.01.01 | Add Mood Event Attributes | As a participant, I want my mood events to contain the current date and time, a required emotional state, an optional reason, and an optional social situation, so I can view the specific details of my moods |
+| Requirement ID | Requirement Name | Rationale | Related Issues |
+|-------------|-------------|-------------|-------------|
+| 01.01.01 | Add Mood Event Attributes | As a participant, I want my mood events to contain the current date and time, a required emotional state, an optional reason, and an optional social situation, so I can view the specific details of my moods | #63 | 
 | 01.01.01 | Add Mood Event to Mood History | As a participant, I want to add a mood event to my mood history, so I can refer to it in the future |
 | 01.02.01 | Mood Emoticons and Colors | As a participant, I want consistent emoticons and colors, so I can easily distinguish the emotional states in any view |
 | 01.03.01 | View Mood Details | As a participant, I want to be able to view the details of past mood events, so I don't need to remember specific details myself. |
