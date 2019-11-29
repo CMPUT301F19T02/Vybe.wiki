@@ -15,7 +15,7 @@ Offering vibe checks ✅ since 2019 😳
 
 ## Reference Documentation
 
-## Meeting Minutes
+## Meeting Minutes / Sprint Planning and Review
 [Click Here](https://github.com/CMPUT301F19T02/Vybe/wiki/Meeting-Minutes)
 
 ## Project Preparation
