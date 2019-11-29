@@ -23,6 +23,10 @@
 * [Glide & Populate ImageView](https://stackoverflow.com/questions/53617681/how-to-set-image-view-from-firebase-storage)
 * [Firebase Auth & Populating ListView](https://www.youtube.com/watch?v=bwgMWBhObDw&list=PLn2n4GESV0AmXOWOam729bC47v0d0Ohee&index=5)
 * [Authentication Redirect](https://stackoverflow.com/questions/17915393/android-login-activity-and-home-activity-redirection) / [Already Logged In](https://stackoverflow.com/questions/37873608/how-do-i-detect-if-a-user-is-already-logged-in-firebase)
+* Uploading a Picture - [1](https://www.youtube.com/watch?v=e8x-nu9-_BM), [2](https://www.youtube.com/watch?v=8nDKwtTcOUg), [3](https://www.youtube.com/watch?v=TMnQJKtmOd4)
+* [Retrieving Object from Database](https://www.youtube.com/watch?v=aPLh31MWewc)
+* [Add Hint to Spinner](https://stackoverflow.com/questions/13877681/how-can-i-add-a-hint-to-the-spinner-widget/13878692#13878692)
+
 
 ## Assets
 * Firebase Firestore
