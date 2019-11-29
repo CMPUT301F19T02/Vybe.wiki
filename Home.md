@@ -14,6 +14,7 @@ Offering vibe checks ✅ since 2019 😳
 * [Jacob Wong](https://github.com/jacobwong98)
 
 ## Reference Documentation
+[Click Here](https://github.com/CMPUT301F19T02/Vybe/wiki/Information-Sources)
 
 ## Meeting Minutes / Sprint Planning and Review
 [Click Here](https://github.com/CMPUT301F19T02/Vybe/wiki/Meeting-Minutes)
