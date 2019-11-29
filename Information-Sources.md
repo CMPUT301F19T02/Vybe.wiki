@@ -19,6 +19,10 @@
 * [Google Maps and Directions](https://www.youtube.com/watch?v=RQxY7rrZATU)
 * [Map Fragment in Scrollview](https://stackoverflow.com/questions/30525066/how-to-set-google-map-fragment-inside-scroll-view)
 * [Authentication/Android Studio](https://stackoverflow.com/questions/27609442/how-to-get-the-sha-1-fingerprint-certificate-in-android-studio-for-debug-mode)
+* [Firebase GetValue onCreate](https://stackoverflow.com/questions/38721407/call-firebase-getvalue-oncreate)
+* [Glide & Populate ImageView](https://stackoverflow.com/questions/53617681/how-to-set-image-view-from-firebase-storage)
+* [Firebase Auth & Populating ListView](https://www.youtube.com/watch?v=bwgMWBhObDw&list=PLn2n4GESV0AmXOWOam729bC47v0d0Ohee&index=5)
+* [Authentication Redirect](https://stackoverflow.com/questions/17915393/android-login-activity-and-home-activity-redirection) / [Already Logged In](https://stackoverflow.com/questions/37873608/how-do-i-detect-if-a-user-is-already-logged-in-firebase)
 
 ## Assets
 * Firebase Firestore
