@@ -5,7 +5,6 @@
 * [Glide](https://bumptech.github.io/glide/)
 
 ## Documentation
- * [Why LocalDateTime?](https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/LocalDateTime.md)
  * [How to use Firestore](https://github.com/CMPUT301F19T02/Vybe/blob/master/docs/Firestore.md)
  * [Firebase Storage Download Files Documentation](https://firebase.google.com/docs/storage/android/download-files?authuser=1)
 
