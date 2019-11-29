@@ -15,6 +15,8 @@
 * [OnClick Stubbing (Java)](https://github.com/TheBroMoe/kebbi-RideBook/blob/6706b2dea096029e57c39ed0b390f756309eaa70/code/KebbiRideBook/app/src/main/java/com/example/kebbi_ridebook/MainActivity.java#L70)
 * [OnClick Stubbing (XML)](https://github.com/TheBroMoe/kebbi-RideBook/blob/6706b2dea096029e57c39ed0b390f756309eaa70/code/KebbiRideBook/app/src/main/res/layout/activity_main.xml#L35)
 * [Sorting by Object Attribute](https://stackoverflow.com/questions/2784514/sort-arraylist-of-custom-objects-by-property)
+* [RecyclerViewItemCountAssertion](https://stackoverflow.com/questions/36399787/how-to-count-recyclerview-items-with-espresso)
+* [InternalMatcherView](https://stackoverflow.com/a/34607110)
 
 ## Assets
 * Firebase Firestore
@@ -24,3 +26,5 @@
 * [Mockflow](https://mockflow.com/app/#Wireframe) used for UI Mockup and Storyboarding
 * UML Designed using [PlantUML](http://plantuml.com)
 * Firebase Security [Rules](https://firebase.google.com/docs/firestore/security/rules-query)
+* [Junit Method Sorters](https://github.com/junit-team/junit4/wiki/Test-execution-order)
+* [JUnit Testing Suite](https://www.tutorialspoint.com/junit/junit_suite_test.htm)
