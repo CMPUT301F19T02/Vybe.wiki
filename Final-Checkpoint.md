@@ -15,6 +15,7 @@
 **5. Object-Oriented Design** - [Here](https://github.com/CMPUT301F19T02/Vybe/wiki/Object-Oriented-Analysis)
 
 **6. Product Backlog** - [Here](https://github.com/CMPUT301F19T02/Vybe/projects/1)
+* [User Requirement Backlog](https://github.com/CMPUT301F19T02/Vybe/wiki/User-Requirement-Backlog) (with associated stories/issues)
 * For our Final Checkpoint, we completed all of the user requirements. 
 * Work done for the Halfway Checkpoint (Part 3 Milestone) is [here](https://github.com/CMPUT301F19T02/Vybe/milestone/1?closed=1) 
 * Work done for the Final Checkpoint (Part 4 Milestone) is [here](https://github.com/CMPUT301F19T02/Vybe/milestone/2?closed=1)
